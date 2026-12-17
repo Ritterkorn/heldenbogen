@@ -1,14 +1,14 @@
 /* Heldenbogen PWA: verified, versioned offline cache. Generated using tests/build.py. */
 'use strict';
-const VERSION="1.0.0";
-const BUILD="e8a961c4327ce6a7";
+const VERSION="2.5";
+const BUILD="710ea563deb1ba55";
 const FILES={
-  "index.html": "6633aca881fc5a27bc9b6a3338f62fc1d68cb9c3fb6e747eb429d23878300bf8",
-  "manifest.webmanifest": "bcf28ed1a23eabcd4ce1292893d42c6edc500ddae0aae860124b06a8e065abca",
-  "storage.js": "be0af811046871865ef5232d5618b39f12536538e304a3e129aa34c8b4ed6598",
+  "index.html": "47c61b8380c2a29ec2bb40e3c97b9d0b8652cba0a5533992e5fdee3864b78ecb",
+  "manifest.webmanifest": "333ec2c119bfc62e58ce87ec378f44027e7df6039bd3c1fa0b3c5e42a901bcf2",
+  "storage.js": "f568fe92c79e819a01aa7514d9b40dcefcba5e7679cb039851312b88f7ac5ae0",
   "legacy-actions.js": "5724caa7573b627c52fb9c9db109aec92532e00d00addcd09e29c457b52cfad5",
-  "pwa.js": "ffdc51b9f798779af962827eb8955431b98010a41a65763f5b804e7bfd2d8e99",
-  "pwa.css": "e0e980b2d3879e18569d33dfe31c4c8da32c9e3f062178b59e0dcb2602abd7d0",
+  "pwa.js": "b4e4d70cd7c6d926d574178eb8aef2c1f3614c270250219e9bf07206457d1b67",
+  "pwa.css": "da2ff7d04c760ac60552cdb99491de3332a13e1fc3b105bf2feba9ee3448102a",
   "offline.html": "ed77bb5cfaf9f122ddcecf1177811fd74f4eea4a8f902a99ce3e5d5931c822e5",
   "icons/icon-48.png": "a18b160b52c1ad2ed62c42904225b41044abed74ecc7307a2b1337fc77624edf",
   "icons/icon-72.png": "8f25d876e275f6ea706d0f88e0bd9182c13e8227edf97fec201ee3e03195c15d",

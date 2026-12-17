@@ -1,7 +1,7 @@
 /* Heldenbogen PWA 1.0 — app shell, storage UI, lifecycle. */
 (() => {
   'use strict';
-  const VERSION='1.0.0', $=id=>document.getElementById(id);
+  const VERSION='2.5', $=id=>document.getElementById(id);
   let snapshot=null, loadedId=null, loadedRevision=null, baseline='', timer=0, storageError='', mirrorError='', reg=null, lastCheck=0, installPrompt=null, updating=false;
   let initDone=false, volatile=false;
   const notice=(title,msg,fn,label=fn?'Bestätigen':'Schließen')=>{if(typeof hbNotice==='function'&&!$('hbMessage')?.open)hbNotice(title,msg,fn,'',label);else if(!fn)console.warn(title,msg);};

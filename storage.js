@@ -134,7 +134,7 @@
     }
     return {characters:[character(data,defaults)],theme:null};
   }
-  function envelope(characters,theme){return {format:FORMAT,schema:1,appVersion:'1.0.0',createdAt:new Date().toISOString(),theme,characters};}
+  function envelope(characters,theme){return {format:FORMAT,schema:1,appVersion:'2.5',createdAt:new Date().toISOString(),theme,characters};}
   // Atomic localStorage replacement; the older value survives quota errors.
   function write(store,characters,expectedPrimary){if(store.getItem(KEY)!==expectedPrimary)fail('Ein anderes Fenster hat die Charakterliste geändert. Bitte neu laden oder exportieren.'); const raw=JSON.stringify(characters);store.setItem(KEY,raw);return raw;}
   // IndexedDB holds two snapshots, separate from the primary localStorage value.

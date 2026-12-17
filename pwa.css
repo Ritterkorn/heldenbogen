@@ -42,3 +42,28 @@ body { min-height:100vh; min-height:100dvh; padding-bottom:env(safe-area-inset-b
 }
 @media(max-height:500px){dialog[open]{max-height:calc(100dvh - 16px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px))!important;overflow:auto}}
 @media print{#pwaPanel,#pwaOpen,#pwaAlert{display:none!important}}
+
+@media screen and (max-width:1180px){
+ html body .main-tabs .main-tabs-actions{justify-content:center!important;gap:12px!important}
+ html body .main-tabs .main-tabs-actions .icon-group{gap:8px!important}
+ html body .main-tabs-actions .icon-group :is(#newBtn,#levelBtn,#exportBtn,#printBtn,label[for=fileInput]).header-icon-action,
+ html body .main-tabs .main-tabs-actions .icon-group label.header-icon-action[for=fileInput]{
+  box-sizing:border-box!important;width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;max-width:44px!important;max-height:44px!important;flex:0 0 44px!important;display:inline-grid!important;place-items:center!important;margin:0!important
+ }
+ html body .main-tabs .main-tabs-nav .tab{min-height:44px!important;line-height:1.2!important}
+ html body dialog .dialog-actions{display:flex;flex-wrap:wrap;gap:8px}
+ html body dialog .dialog-actions>button{min-height:44px;max-width:100%;white-space:normal}
+}
+@media screen and (max-width:600px){
+ html body .main-tabs .main-tabs-nav{gap:8px!important}
+ html body #creatorDialog .creator-steps{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(100%,104px),1fr))!important;gap:6px!important}
+ html body #creatorDialog .creator-steps .creator-step-pill{min-width:0!important;min-height:44px!important;white-space:normal!important;margin:0!important;padding:5px!important}
+ html body #rkInvDialog .rk-inv-fields{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+}
+@media screen and (max-width:760px){
+ html body footer.app-footer .rk-footer-build{left:auto!important;right:max(12px,env(safe-area-inset-right,0px))!important;text-align:right!important}
+}
+.rk-item{touch-action:none;-webkit-touch-callout:none}
+.pwa-touch-grab{outline:2px solid var(--gc-ui-accent,#c6a674)!important;opacity:.72}
+.hb-touch-preview{position:fixed;z-index:99999;pointer-events:none;display:grid;place-items:center;width:40px;height:40px;box-sizing:border-box;padding:4px;border:1px solid var(--gc-ui-accent,#c6a674);border-radius:8px;background:var(--gc-ui-panel,#142133);transform:translate(-50%,calc(-100% - 10px));box-shadow:0 2px 6px #0008}
+.hb-touch-preview img,.hb-touch-preview svg{position:static!important;display:block;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain;transform:none!important}
