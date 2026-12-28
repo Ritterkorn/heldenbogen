@@ -1,0 +1,69 @@
+/* PWA additions only. Original Gemstone tokens remain authoritative. */
+html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+body { min-height:100vh; min-height:100dvh; padding-bottom:env(safe-area-inset-bottom,0px); }
+@media(display-mode:standalone){
+  body > header{padding-top:calc(9px + env(safe-area-inset-top,0px))!important}
+  body > main,body > header,body > footer{padding-left:max(env(safe-area-inset-left,0px),12px);padding-right:max(env(safe-area-inset-right,0px),12px)}
+}
+#pwaOpen{font-size:11px;min-height:36px;margin:6px auto;display:flex;max-width:100%;white-space:normal;}
+#pwaOpen.pwa-update{border-color:var(--gc-c3a475,#c6a674)}
+#pwaOpen.pwa-warning{border-color:#e4a46b;color:#ffe1bc}
+#pwaAlert:not(:empty){position:fixed;z-index:2000;bottom:max(8px,env(safe-area-inset-bottom));left:8px;right:8px;max-width:640px;margin:auto;padding:10px;background:var(--gc-ui-panel,#121f31);color:var(--gc-ui-text,#f1f5fb);border:1px solid #e4a46b;border-radius:10px;font-size:13px;pointer-events:none;overflow-wrap:anywhere;box-shadow:0 6px 24px #000a}
+#pwaPanel{width:min(580px,calc(100vw - 24px));max-height:calc(100dvh - 24px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));overflow:auto;color:var(--text);overscroll-behavior:contain}
+#pwaPanel h2{margin-bottom:10px}
+#pwaPanel h3{margin:18px 0 8px}
+#pwaPanel p{font-size:13px;line-height:1.45;color:var(--muted);margin:7px 0}
+#pwaPanel button,#pwaPanel .file-btn{min-height:42px}
+#pwaPanel [hidden]{display:none!important}
+#pwaPanel .pwa-actions{display:flex;gap:8px;flex-wrap:wrap}
+#pwaPanel .pwa-character{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px;border:1px solid var(--border);border-radius:8px;margin:6px 0}
+#pwaPanel .pwa-character strong,#pwaPanel .pwa-character small{display:block;overflow-wrap:anywhere}
+#pwaPanel .pwa-character small{color:var(--muted)}
+#pwaStorageStatus[data-kind="error"]{color:#ffd2a5}
+#pwaImport{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+#pwaPanel .file-btn:focus-within{outline:2px solid var(--accent)}
+#pwaPanel .pwa-version{font-size:11px;color:var(--muted)}
+#pwaPanel .pwa-close{position:sticky;bottom:0;padding:8px 0;background:var(--panel)}
+.rk-item{touch-action:none;-webkit-touch-callout:none;}
+.pwa-touch-grab{outline:2px solid var(--gc-c3a475,#c6a674)!important;opacity:.72}
+.pwa-drag-ghost{position:fixed!important;z-index:99999!important;pointer-events:none!important;opacity:.8!important;transform:translate(-50%,-50%);margin:0!important}
+@media(any-pointer:coarse){
+  input:not([type=checkbox]):not([type=radio]),select,textarea{font-size:16px!important}
+  button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  #pwaPanel button,#pwaPanel .file-btn{min-height:44px}
+  #inventoryPage .rk-inv-layout{min-width:0}
+}
+@media(max-width:850px){#inventoryPage .rk-inv-side{grid-column:1!important}#inventoryPage .rk-equip{grid-row:auto!important}}
+@media(max-width:600px){
+  html body .main-tabs-nav{grid-template-columns:repeat(2,minmax(0,1fr))!important;overflow:visible!important;}
+  html body .main-tabs-nav .tab{white-space:normal!important;overflow-wrap:anywhere!important;min-width:0!important;padding-inline:3px!important;font-size:clamp(10px,2.7vw,13px)!important;min-height:44px!important;}
+  #pwaPanel{padding:12px}
+  #pwaPanel .pwa-actions>*{flex:1 1 130px}
+}
+@media(max-height:500px){dialog[open]{max-height:calc(100dvh - 16px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px))!important;overflow:auto}}
+@media print{#pwaPanel,#pwaOpen,#pwaAlert{display:none!important}}
+
+@media screen and (max-width:1180px){
+ html body .main-tabs .main-tabs-actions{justify-content:center!important;gap:12px!important}
+ html body .main-tabs .main-tabs-actions .icon-group{gap:8px!important}
+ html body .main-tabs-actions .icon-group :is(#newBtn,#levelBtn,#exportBtn,#printBtn,label[for=fileInput]).header-icon-action,
+ html body .main-tabs .main-tabs-actions .icon-group label.header-icon-action[for=fileInput]{
+  box-sizing:border-box!important;width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;max-width:44px!important;max-height:44px!important;flex:0 0 44px!important;display:inline-grid!important;place-items:center!important;margin:0!important
+ }
+ html body .main-tabs .main-tabs-nav .tab{min-height:44px!important;line-height:1.2!important}
+ html body dialog .dialog-actions{display:flex;flex-wrap:wrap;gap:8px}
+ html body dialog .dialog-actions>button{min-height:44px;max-width:100%;white-space:normal}
+}
+@media screen and (max-width:600px){
+ html body .main-tabs .main-tabs-nav{gap:8px!important}
+ html body #creatorDialog .creator-steps{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(100%,104px),1fr))!important;gap:6px!important}
+ html body #creatorDialog .creator-steps .creator-step-pill{min-width:0!important;min-height:44px!important;white-space:normal!important;margin:0!important;padding:5px!important}
+ html body #rkInvDialog .rk-inv-fields{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+}
+@media screen and (max-width:760px){
+ html body footer.app-footer .rk-footer-build{left:auto!important;right:max(12px,env(safe-area-inset-right,0px))!important;text-align:right!important}
+}
+.rk-item{touch-action:none;-webkit-touch-callout:none}
+.pwa-touch-grab{outline:2px solid var(--gc-ui-accent,#c6a674)!important;opacity:.72}
+.hb-touch-preview{position:fixed;z-index:99999;pointer-events:none;display:grid;place-items:center;width:40px;height:40px;box-sizing:border-box;padding:4px;border:1px solid var(--gc-ui-accent,#c6a674);border-radius:8px;background:var(--gc-ui-panel,#142133);transform:translate(-50%,calc(-100% - 10px));box-shadow:0 2px 6px #0008}
+.hb-touch-preview img,.hb-touch-preview svg{position:static!important;display:block;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain;transform:none!important}
