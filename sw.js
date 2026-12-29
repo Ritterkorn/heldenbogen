@@ -1,9 +1,9 @@
 /* Heldenbogen PWA: verified, versioned offline cache. Generated using tests/build.py. */
 'use strict';
 const VERSION="2.6";
-const BUILD="8f11ec77cc34bfc7";
+const BUILD="79ac3a5594fd6ee3";
 const FILES={
-  "index.html": "2197d825ff6678cc2dbe6dbbd623bd7e6465e0a59b8c5ee6dbd7b4bf67f13f5c",
+  "index.html": "df934abce0e53510a333b847767a986fd670a0f03194cd385239487fced862b5",
   "manifest.webmanifest": "fa7604c8502578426ed4d8714903ffc6cd0431d4c17ef0886ae96e8594062671",
   "storage.js": "472e1f2f6e2fbe49311c5453d2b2644b0e09cb1a3e53454fd3f90c41326ed85a",
   "legacy-actions.js": "5724caa7573b627c52fb9c9db109aec92532e00d00addcd09e29c457b52cfad5",
